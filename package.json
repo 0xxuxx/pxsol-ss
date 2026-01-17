@@ -1,0 +1,25 @@
+{
+  "name": "pxsol-ss",
+  "version": "0.1.0",
+  "description": "Solana program for on-chain contract interaction",
+  "scripts": {
+    "build": "cargo build-sbf",
+    "test": "cargo test",
+    "dev": "cargo watch -x 'build-sbf'",
+    "deploy": "solana program deploy ./target/deploy/pxsol_ss.so --program-id ./target/deploy/pxsol_ss-keypair.json",
+    "update": "solana program deploy ./target/deploy/pxsol_ss.so --program-id ./target/deploy/pxsol_ss-keypair.json"
+  },
+  "keywords": ["solana", "blockchain"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.4.6",
+    "@coral-xyz/anchor": "^0.30.1"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.4.6",
+    "dotenv": "^16.4.5"
+  }
+}
